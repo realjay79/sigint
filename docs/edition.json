@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T00:55:56.027473988Z",
+  "generated": "2026-11-29T12:47:27.324986727Z",
   "edition": 128,
   "name": "SIGINT",
   "mark": "^C",
@@ -15,22 +15,6 @@
     }
   },
   "items": [
-    {
-      "id": "kev:CVE-2026-129243",
-      "source": "kev",
-      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "published": "2026-11-27T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "OSGeo GeoServer. Confirmed exploited in the wild. Federal remediation due 30 November.",
-      "cves": [
-        "CVE-2026-129243"
-      ],
-      "scored_at": "2026-11-27T23:49:47.514106876Z"
-    },
     {
       "id": "kev:CVE-2026-136716",
       "source": "kev",
@@ -62,6 +46,22 @@
         "CVE-2026-120705"
       ],
       "scored_at": "2026-11-27T23:49:47.514104653Z"
+    },
+    {
+      "id": "kev:CVE-2026-129243",
+      "source": "kev",
+      "title": "CVE-2026-129243 — OSGeo GeoServer Incorrect Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+      "published": "2026-11-27T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "OSGeo GeoServer. Confirmed exploited in the wild. Federal remediation due 30 November.",
+      "cves": [
+        "CVE-2026-129243"
+      ],
+      "scored_at": "2026-11-27T23:49:47.514106876Z"
     }
   ],
   "noise": null
