@@ -127,22 +127,6 @@
     ],
     "scored_at": "2026-11-25T23:53:47.460661167Z"
   },
-  "kev:CVE-2026-111357": {
-    "id": "kev:CVE-2026-111357",
-    "source": "kev",
-    "title": "CVE-2026-111357 — Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-    "published": "2026-10-30T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Ivanti Connect Secure. Confirmed exploited in the wild. Federal remediation due 2 November.",
-    "cves": [
-      "CVE-2026-111357"
-    ],
-    "scored_at": "2026-10-30T23:22:33.336759588Z"
-  },
   "kev:CVE-2026-111560": {
     "id": "kev:CVE-2026-111560",
     "source": "kev",
@@ -238,22 +222,6 @@
       "CVE-2026-116779"
     ],
     "scored_at": "2026-11-09T23:54:40.746815111Z"
-  },
-  "kev:CVE-2026-118527": {
-    "id": "kev:CVE-2026-118527",
-    "source": "kev",
-    "title": "CVE-2026-118527 — Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
-    "published": "2026-10-30T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Ivanti Connect Secure. Confirmed exploited in the wild. Federal remediation due 13 November.",
-    "cves": [
-      "CVE-2026-118527"
-    ],
-    "scored_at": "2026-10-30T23:22:33.336754278Z"
   },
   "kev:CVE-2026-119977": {
     "id": "kev:CVE-2026-119977",
