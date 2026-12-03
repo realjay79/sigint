@@ -223,22 +223,6 @@
     ],
     "scored_at": "2026-11-09T23:54:40.746815111Z"
   },
-  "kev:CVE-2026-119977": {
-    "id": "kev:CVE-2026-119977",
-    "source": "kev",
-    "title": "CVE-2026-119977 — WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
-    "published": "2026-11-03T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "WordPress WordPress Core. Confirmed exploited in the wild. Federal remediation due 6 November.",
-    "cves": [
-      "CVE-2026-119977"
-    ],
-    "scored_at": "2026-11-03T21:21:38.387689414Z"
-  },
   "kev:CVE-2026-120705": {
     "id": "kev:CVE-2026-120705",
     "source": "kev",
