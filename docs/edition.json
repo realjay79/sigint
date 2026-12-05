@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T05:12:57.638614062Z",
+  "generated": "2026-12-05T16:41:27.033101885Z",
   "edition": 134,
   "name": "SIGINT",
   "mark": "^C",
@@ -16,22 +16,6 @@
   },
   "items": [
     {
-      "id": "kev:CVE-2026-139934",
-      "source": "kev",
-      "title": "CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "published": "2026-12-04T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Microsoft Azure API Management (APIM). Confirmed exploited in the wild. Federal remediation due 7 December.",
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "scored_at": "2026-12-04T20:04:55.620676673Z"
-    },
-    {
       "id": "kev:CVE-2026-80326",
       "source": "kev",
       "title": "CVE-2026-80326 — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
@@ -46,6 +30,22 @@
         "CVE-2026-80326"
       ],
       "scored_at": "2026-12-04T20:04:55.620681957Z"
+    },
+    {
+      "id": "kev:CVE-2026-139934",
+      "source": "kev",
+      "title": "CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "published": "2026-12-04T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Microsoft Azure API Management (APIM). Confirmed exploited in the wild. Federal remediation due 7 December.",
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "scored_at": "2026-12-04T20:04:55.620676673Z"
     },
     {
       "id": "kev:CVE-2026-80325",
