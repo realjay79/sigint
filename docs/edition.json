@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T01:21:05.260362938Z",
+  "generated": "2026-12-06T12:45:16.427699174Z",
   "edition": 135,
   "name": "SIGINT",
   "mark": "^C",
@@ -32,22 +32,6 @@
       "scored_at": "2026-12-04T20:04:55.620681957Z"
     },
     {
-      "id": "kev:CVE-2026-80325",
-      "source": "kev",
-      "title": "CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "published": "2026-12-04T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Ping Identity PingIDM. Confirmed exploited in the wild. Federal remediation due 7 December.",
-      "cves": [
-        "CVE-2026-80325"
-      ],
-      "scored_at": "2026-12-04T20:04:55.620679971Z"
-    },
-    {
       "id": "kev:CVE-2026-139934",
       "source": "kev",
       "title": "CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -62,6 +46,22 @@
         "CVE-2026-139934"
       ],
       "scored_at": "2026-12-04T20:04:55.620676673Z"
+    },
+    {
+      "id": "kev:CVE-2026-80325",
+      "source": "kev",
+      "title": "CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "published": "2026-12-04T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Ping Identity PingIDM. Confirmed exploited in the wild. Federal remediation due 7 December.",
+      "cves": [
+        "CVE-2026-80325"
+      ],
+      "scored_at": "2026-12-04T20:04:55.620679971Z"
     }
   ],
   "noise": null
