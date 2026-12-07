@@ -1,68 +1,15 @@
 {
-  "generated": "2026-12-06T22:31:20.513482302Z",
-  "edition": 135,
+  "generated": "2026-12-07T05:12:45.738861577Z",
+  "edition": 136,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 3,
-    "by_source": {
-      "kev": 3
-    },
-    "by_quadrant": {
-      "STANDING ORDERS": 3
-    }
+    "total": 0,
+    "by_source": {},
+    "by_quadrant": {}
   },
-  "items": [
-    {
-      "id": "kev:CVE-2026-139934",
-      "source": "kev",
-      "title": "CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-      "published": "2026-12-04T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Microsoft Azure API Management (APIM). Confirmed exploited in the wild. Federal remediation due 7 December.",
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "scored_at": "2026-12-04T20:04:55.620676673Z"
-    },
-    {
-      "id": "kev:CVE-2026-80325",
-      "source": "kev",
-      "title": "CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-      "published": "2026-12-04T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Ping Identity PingIDM. Confirmed exploited in the wild. Federal remediation due 7 December.",
-      "cves": [
-        "CVE-2026-80325"
-      ],
-      "scored_at": "2026-12-04T20:04:55.620679971Z"
-    },
-    {
-      "id": "kev:CVE-2026-80326",
-      "source": "kev",
-      "title": "CVE-2026-80326 — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-      "published": "2026-12-04T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Ping Identity PingIDM. Confirmed exploited in the wild. Federal remediation due 7 December.",
-      "cves": [
-        "CVE-2026-80326"
-      ],
-      "scored_at": "2026-12-04T20:04:55.620681957Z"
-    }
-  ],
+  "items": null,
   "noise": null
 }
