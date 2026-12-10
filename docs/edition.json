@@ -1,35 +1,115 @@
 {
-  "generated": "2026-12-09T08:34:55.650081292Z",
-  "edition": 138,
+  "generated": "2026-12-10T01:57:23.109947139Z",
+  "edition": 139,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 1,
+    "total": 6,
     "by_source": {
-      "kev": 1
+      "kev": 6
     },
     "by_quadrant": {
-      "STANDING ORDERS": 1
+      "STANDING ORDERS": 6
     }
   },
   "items": [
     {
-      "id": "kev:CVE-2026-145693",
+      "id": "kev:CVE-2026-145717",
       "source": "kev",
-      "title": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-      "published": "2026-12-07T00:00:00Z",
+      "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "published": "2026-12-09T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Microsoft Exchange Server. Confirmed exploited in the wild. Federal remediation due 10 December.",
+      "dek": "F5 BIG-IP APM. Confirmed exploited in the wild. Federal remediation due 12 December.",
       "cves": [
-        "CVE-2026-145693"
+        "CVE-2026-145717"
       ],
-      "scored_at": "2026-12-07T21:10:58.963271121Z"
+      "scored_at": "2026-12-10T01:57:22.290759584Z"
+    },
+    {
+      "id": "kev:CVE-2026-131530",
+      "source": "kev",
+      "title": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Cisco Secure Email Gateway. Confirmed exploited in the wild. Federal remediation due 12 December.",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290762859Z"
+    },
+    {
+      "id": "kev:CVE-2026-142748",
+      "source": "kev",
+      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Microsoft .NET Framework. Confirmed exploited in the wild. Federal remediation due 12 December.",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290755378Z"
+    },
+    {
+      "id": "kev:CVE-2026-52910",
+      "source": "kev",
+      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Linux Kernel. Confirmed exploited in the wild. Federal remediation due 12 December.",
+      "cves": [
+        "CVE-2026-52910"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290753415Z"
+    },
+    {
+      "id": "kev:CVE-2026-23871",
+      "source": "kev",
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290751181Z"
+    },
+    {
+      "id": "kev:CVE-2026-144435",
+      "source": "kev",
+      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290761527Z"
     }
   ],
   "noise": null

@@ -95,38 +95,6 @@
     ],
     "scored_at": "2026-11-25T23:53:47.460661167Z"
   },
-  "kev:CVE-2026-111560": {
-    "id": "kev:CVE-2026-111560",
-    "source": "kev",
-    "title": "CVE-2026-111560 — Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
-    "published": "2026-11-10T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Barracuda Networks Multiple Products. Confirmed exploited in the wild. Federal remediation due 13 November.",
-    "cves": [
-      "CVE-2026-111560"
-    ],
-    "scored_at": "2026-11-10T21:36:14.378980406Z"
-  },
-  "kev:CVE-2026-111793": {
-    "id": "kev:CVE-2026-111793",
-    "source": "kev",
-    "title": "CVE-2026-111793 — Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
-    "published": "2026-11-10T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Openwave Messaging Limited Webtop Media Transcoder. Confirmed exploited in the wild. Federal remediation due 24 November.",
-    "cves": [
-      "CVE-2026-111793"
-    ],
-    "scored_at": "2026-11-10T21:36:14.378977331Z"
-  },
   "kev:CVE-2026-114713": {
     "id": "kev:CVE-2026-114713",
     "source": "kev",
@@ -158,22 +126,6 @@
       "CVE-2026-115731"
     ],
     "scored_at": "2026-11-18T01:57:27.697646506Z"
-  },
-  "kev:CVE-2026-116606": {
-    "id": "kev:CVE-2026-116606",
-    "source": "kev",
-    "title": "CVE-2026-116606 — Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
-    "published": "2026-11-10T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Barracuda Networks Barracuda Email Security Gateway (ESG). Confirmed exploited in the wild. Federal remediation due 13 November.",
-    "cves": [
-      "CVE-2026-116606"
-    ],
-    "scored_at": "2026-11-10T21:36:14.378982328Z"
   },
   "kev:CVE-2026-120705": {
     "id": "kev:CVE-2026-120705",
@@ -223,22 +175,6 @@
     ],
     "scored_at": "2026-11-20T22:26:13.203393387Z"
   },
-  "kev:CVE-2026-124194": {
-    "id": "kev:CVE-2026-124194",
-    "source": "kev",
-    "title": "CVE-2026-124194 — Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-    "published": "2026-11-10T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Microsoft Office. Confirmed exploited in the wild. Federal remediation due 24 November.",
-    "cves": [
-      "CVE-2026-124194"
-    ],
-    "scored_at": "2026-11-10T21:36:14.378974687Z"
-  },
   "kev:CVE-2026-125160": {
     "id": "kev:CVE-2026-125160",
     "source": "kev",
@@ -254,22 +190,6 @@
       "CVE-2026-125160"
     ],
     "scored_at": "2026-11-30T20:38:30.308699173Z"
-  },
-  "kev:CVE-2026-125350": {
-    "id": "kev:CVE-2026-125350",
-    "source": "kev",
-    "title": "CVE-2026-125350 — Google Chromium Use-After-Free Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
-    "published": "2026-11-10T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Google Chromium. Confirmed exploited in the wild. Federal remediation due 24 November.",
-    "cves": [
-      "CVE-2026-125350"
-    ],
-    "scored_at": "2026-11-10T21:36:14.378983771Z"
   },
   "kev:CVE-2026-129243": {
     "id": "kev:CVE-2026-129243",
@@ -302,6 +222,22 @@
       "CVE-2026-129448"
     ],
     "scored_at": "2026-11-20T22:26:13.203390251Z"
+  },
+  "kev:CVE-2026-131530": {
+    "id": "kev:CVE-2026-131530",
+    "source": "kev",
+    "title": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+    "published": "2026-12-09T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Cisco Secure Email Gateway. Confirmed exploited in the wild. Federal remediation due 12 December.",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "scored_at": "2026-12-10T01:57:22.290762859Z"
   },
   "kev:CVE-2026-131914": {
     "id": "kev:CVE-2026-131914",
@@ -511,6 +447,38 @@
     ],
     "scored_at": "2026-12-04T20:04:55.620676673Z"
   },
+  "kev:CVE-2026-142748": {
+    "id": "kev:CVE-2026-142748",
+    "source": "kev",
+    "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "published": "2026-12-09T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Microsoft .NET Framework. Confirmed exploited in the wild. Federal remediation due 12 December.",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "scored_at": "2026-12-10T01:57:22.290755378Z"
+  },
+  "kev:CVE-2026-144435": {
+    "id": "kev:CVE-2026-144435",
+    "source": "kev",
+    "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+    "published": "2026-12-09T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "scored_at": "2026-12-10T01:57:22.290761527Z"
+  },
   "kev:CVE-2026-145693": {
     "id": "kev:CVE-2026-145693",
     "source": "kev",
@@ -527,21 +495,37 @@
     ],
     "scored_at": "2026-12-07T21:10:58.963271121Z"
   },
-  "kev:CVE-2026-20320": {
-    "id": "kev:CVE-2026-20320",
+  "kev:CVE-2026-145717": {
+    "id": "kev:CVE-2026-145717",
     "source": "kev",
-    "title": "CVE-2026-20320 — Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-    "published": "2026-11-10T00:00:00Z",
+    "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+    "published": "2026-12-09T00:00:00Z",
     "novelty": 3,
     "actionability": 5,
     "score": 8,
     "quadrant": "STANDING ORDERS",
-    "dek": "Cisco BroadWorks. Confirmed exploited in the wild. Federal remediation due 24 November.",
+    "dek": "F5 BIG-IP APM. Confirmed exploited in the wild. Federal remediation due 12 December.",
     "cves": [
-      "CVE-2026-20320"
+      "CVE-2026-145717"
     ],
-    "scored_at": "2026-11-10T21:36:14.378979054Z"
+    "scored_at": "2026-12-10T01:57:22.290759584Z"
+  },
+  "kev:CVE-2026-23871": {
+    "id": "kev:CVE-2026-23871",
+    "source": "kev",
+    "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+    "published": "2026-12-09T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
+    "cves": [
+      "CVE-2026-23871"
+    ],
+    "scored_at": "2026-12-10T01:57:22.290751181Z"
   },
   "kev:CVE-2026-40217": {
     "id": "kev:CVE-2026-40217",
@@ -558,6 +542,22 @@
       "CVE-2026-40217"
     ],
     "scored_at": "2026-11-18T22:46:16.244265304Z"
+  },
+  "kev:CVE-2026-52910": {
+    "id": "kev:CVE-2026-52910",
+    "source": "kev",
+    "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+    "published": "2026-12-09T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Linux Kernel. Confirmed exploited in the wild. Federal remediation due 12 December.",
+    "cves": [
+      "CVE-2026-52910"
+    ],
+    "scored_at": "2026-12-10T01:57:22.290753415Z"
   },
   "kev:CVE-2026-61500": {
     "id": "kev:CVE-2026-61500",
