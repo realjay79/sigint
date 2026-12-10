@@ -1,20 +1,84 @@
 {
-  "generated": "2026-12-10T01:57:23.109947139Z",
+  "generated": "2026-12-10T19:03:01.214308382Z",
   "edition": 139,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 6,
+    "total": 9,
     "by_source": {
-      "kev": 6
+      "kev": 9
     },
     "by_quadrant": {
-      "STANDING ORDERS": 6
+      "STANDING ORDERS": 9
     }
   },
   "items": [
+    {
+      "id": "kev:CVE-2026-136858",
+      "source": "kev",
+      "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "JetBrains TeamCity. Confirmed exploited in the wild. Federal remediation due 13 December.",
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "scored_at": "2026-12-10T19:03:00.42388372Z"
+    },
+    {
+      "id": "kev:CVE-2026-147577",
+      "source": "kev",
+      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Fortinet FortiAnalyzer and FortiManager. Confirmed exploited in the wild. Federal remediation due 13 December.",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "scored_at": "2026-12-10T19:03:00.423887242Z"
+    },
+    {
+      "id": "kev:CVE-2026-0342",
+      "source": "kev",
+      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "scored_at": "2026-12-10T19:03:00.423889413Z"
+    },
+    {
+      "id": "kev:CVE-2026-23871",
+      "source": "kev",
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290751181Z"
+    },
     {
       "id": "kev:CVE-2026-145717",
       "source": "kev",
@@ -48,6 +112,22 @@
       "scored_at": "2026-12-10T01:57:22.290762859Z"
     },
     {
+      "id": "kev:CVE-2026-144435",
+      "source": "kev",
+      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "cves": [
+        "CVE-2026-144435"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290761527Z"
+    },
+    {
       "id": "kev:CVE-2026-142748",
       "source": "kev",
       "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
@@ -78,38 +158,6 @@
         "CVE-2026-52910"
       ],
       "scored_at": "2026-12-10T01:57:22.290753415Z"
-    },
-    {
-      "id": "kev:CVE-2026-23871",
-      "source": "kev",
-      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
-      "cves": [
-        "CVE-2026-23871"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290751181Z"
-    },
-    {
-      "id": "kev:CVE-2026-144435",
-      "source": "kev",
-      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
-      "cves": [
-        "CVE-2026-144435"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290761527Z"
     }
   ],
   "noise": null

@@ -79,6 +79,22 @@
     ],
     "scored_at": "2026-11-20T22:26:13.203396162Z"
   },
+  "kev:CVE-2026-0342": {
+    "id": "kev:CVE-2026-0342",
+    "source": "kev",
+    "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+    "published": "2026-12-10T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
+    "cves": [
+      "CVE-2026-0342"
+    ],
+    "scored_at": "2026-12-10T19:03:00.423889413Z"
+  },
   "kev:CVE-2026-103406": {
     "id": "kev:CVE-2026-103406",
     "source": "kev",
@@ -431,6 +447,22 @@
     ],
     "scored_at": "2026-11-27T23:49:47.514109129Z"
   },
+  "kev:CVE-2026-136858": {
+    "id": "kev:CVE-2026-136858",
+    "source": "kev",
+    "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+    "published": "2026-12-10T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "JetBrains TeamCity. Confirmed exploited in the wild. Federal remediation due 13 December.",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "scored_at": "2026-12-10T19:03:00.42388372Z"
+  },
   "kev:CVE-2026-139934": {
     "id": "kev:CVE-2026-139934",
     "source": "kev",
@@ -510,6 +542,22 @@
       "CVE-2026-145717"
     ],
     "scored_at": "2026-12-10T01:57:22.290759584Z"
+  },
+  "kev:CVE-2026-147577": {
+    "id": "kev:CVE-2026-147577",
+    "source": "kev",
+    "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+    "published": "2026-12-10T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Fortinet FortiAnalyzer and FortiManager. Confirmed exploited in the wild. Federal remediation due 13 December.",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "scored_at": "2026-12-10T19:03:00.423887242Z"
   },
   "kev:CVE-2026-23871": {
     "id": "kev:CVE-2026-23871",
