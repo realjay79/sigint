@@ -111,6 +111,22 @@
     ],
     "scored_at": "2026-11-25T23:53:47.460661167Z"
   },
+  "kev:CVE-2026-105519": {
+    "id": "kev:CVE-2026-105519",
+    "source": "kev",
+    "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+    "published": "2026-12-10T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Microsoft Windows. Confirmed exploited in the wild. Federal remediation due 13 December.",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "scored_at": "2026-12-11T09:55:09.793342037Z"
+  },
   "kev:CVE-2026-114713": {
     "id": "kev:CVE-2026-114713",
     "source": "kev",

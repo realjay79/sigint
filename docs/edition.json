@@ -1,20 +1,52 @@
 {
-  "generated": "2026-12-10T19:03:01.214308382Z",
-  "edition": 139,
+  "generated": "2026-12-11T09:55:10.157319639Z",
+  "edition": 140,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 9,
+    "total": 10,
     "by_source": {
-      "kev": 9
+      "kev": 10
     },
     "by_quadrant": {
-      "STANDING ORDERS": 9
+      "STANDING ORDERS": 10
     }
   },
   "items": [
+    {
+      "id": "kev:CVE-2026-0342",
+      "source": "kev",
+      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "scored_at": "2026-12-10T19:03:00.423889413Z"
+    },
+    {
+      "id": "kev:CVE-2026-105519",
+      "source": "kev",
+      "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Microsoft Windows. Confirmed exploited in the wild. Federal remediation due 13 December.",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "scored_at": "2026-12-11T09:55:09.793342037Z"
+    },
     {
       "id": "kev:CVE-2026-136858",
       "source": "kev",
@@ -48,36 +80,36 @@
       "scored_at": "2026-12-10T19:03:00.423887242Z"
     },
     {
-      "id": "kev:CVE-2026-0342",
+      "id": "kev:CVE-2026-144435",
       "source": "kev",
-      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "published": "2026-12-10T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "scored_at": "2026-12-10T19:03:00.423889413Z"
-    },
-    {
-      "id": "kev:CVE-2026-23871",
-      "source": "kev",
-      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
       "published": "2026-12-09T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
       "cves": [
-        "CVE-2026-23871"
+        "CVE-2026-144435"
       ],
-      "scored_at": "2026-12-10T01:57:22.290751181Z"
+      "scored_at": "2026-12-10T01:57:22.290761527Z"
+    },
+    {
+      "id": "kev:CVE-2026-52910",
+      "source": "kev",
+      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "published": "2026-12-09T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Linux Kernel. Confirmed exploited in the wild. Federal remediation due 12 December.",
+      "cves": [
+        "CVE-2026-52910"
+      ],
+      "scored_at": "2026-12-10T01:57:22.290753415Z"
     },
     {
       "id": "kev:CVE-2026-145717",
@@ -112,20 +144,20 @@
       "scored_at": "2026-12-10T01:57:22.290762859Z"
     },
     {
-      "id": "kev:CVE-2026-144435",
+      "id": "kev:CVE-2026-23871",
       "source": "kev",
-      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
       "published": "2026-12-09T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
+      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
       "cves": [
-        "CVE-2026-144435"
+        "CVE-2026-23871"
       ],
-      "scored_at": "2026-12-10T01:57:22.290761527Z"
+      "scored_at": "2026-12-10T01:57:22.290751181Z"
     },
     {
       "id": "kev:CVE-2026-142748",
@@ -142,22 +174,6 @@
         "CVE-2026-142748"
       ],
       "scored_at": "2026-12-10T01:57:22.290755378Z"
-    },
-    {
-      "id": "kev:CVE-2026-52910",
-      "source": "kev",
-      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Linux Kernel. Confirmed exploited in the wild. Federal remediation due 12 December.",
-      "cves": [
-        "CVE-2026-52910"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290753415Z"
     }
   ],
   "noise": null
