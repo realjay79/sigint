@@ -1,35 +1,35 @@
 {
-  "generated": "2026-12-11T09:55:10.157319639Z",
-  "edition": 140,
+  "generated": "2026-12-12T04:46:55.238584582Z",
+  "edition": 141,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 10,
+    "total": 5,
     "by_source": {
-      "kev": 10
+      "kev": 5
     },
     "by_quadrant": {
-      "STANDING ORDERS": 10
+      "STANDING ORDERS": 5
     }
   },
   "items": [
     {
-      "id": "kev:CVE-2026-0342",
+      "id": "kev:CVE-2026-140097",
       "source": "kev",
-      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "published": "2026-12-10T00:00:00Z",
+      "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "published": "2026-12-11T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
+      "dek": "Vite Vite. Confirmed exploited in the wild. Federal remediation due 14 December.",
       "cves": [
-        "CVE-2026-0342"
+        "CVE-2026-140097"
       ],
-      "scored_at": "2026-12-10T19:03:00.423889413Z"
+      "scored_at": "2026-12-12T04:46:54.425373Z"
     },
     {
       "id": "kev:CVE-2026-105519",
@@ -64,6 +64,22 @@
       "scored_at": "2026-12-10T19:03:00.42388372Z"
     },
     {
+      "id": "kev:CVE-2026-0342",
+      "source": "kev",
+      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Palo Alto Networks PAN-OS. Confirmed exploited in the wild. Federal remediation due 24 December.",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "scored_at": "2026-12-10T19:03:00.423889413Z"
+    },
+    {
       "id": "kev:CVE-2026-147577",
       "source": "kev",
       "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
@@ -78,102 +94,6 @@
         "CVE-2026-147577"
       ],
       "scored_at": "2026-12-10T19:03:00.423887242Z"
-    },
-    {
-      "id": "kev:CVE-2026-144435",
-      "source": "kev",
-      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "F5 AI Guardrails and Red Team. Confirmed exploited in the wild. Federal remediation due 23 December.",
-      "cves": [
-        "CVE-2026-144435"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290761527Z"
-    },
-    {
-      "id": "kev:CVE-2026-52910",
-      "source": "kev",
-      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Linux Kernel. Confirmed exploited in the wild. Federal remediation due 12 December.",
-      "cves": [
-        "CVE-2026-52910"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290753415Z"
-    },
-    {
-      "id": "kev:CVE-2026-145717",
-      "source": "kev",
-      "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "F5 BIG-IP APM. Confirmed exploited in the wild. Federal remediation due 12 December.",
-      "cves": [
-        "CVE-2026-145717"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290759584Z"
-    },
-    {
-      "id": "kev:CVE-2026-131530",
-      "source": "kev",
-      "title": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Cisco Secure Email Gateway. Confirmed exploited in the wild. Federal remediation due 12 December.",
-      "cves": [
-        "CVE-2026-131530"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290762859Z"
-    },
-    {
-      "id": "kev:CVE-2026-23871",
-      "source": "kev",
-      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Meta Platforms WhatsApp. Confirmed exploited in the wild. Federal remediation due 23 December.",
-      "cves": [
-        "CVE-2026-23871"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290751181Z"
-    },
-    {
-      "id": "kev:CVE-2026-142748",
-      "source": "kev",
-      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-      "published": "2026-12-09T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Microsoft .NET Framework. Confirmed exploited in the wild. Federal remediation due 12 December.",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "scored_at": "2026-12-10T01:57:22.290755378Z"
     }
   ],
   "noise": null

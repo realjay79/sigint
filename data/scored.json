@@ -495,6 +495,22 @@
     ],
     "scored_at": "2026-12-04T20:04:55.620676673Z"
   },
+  "kev:CVE-2026-140097": {
+    "id": "kev:CVE-2026-140097",
+    "source": "kev",
+    "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+    "published": "2026-12-11T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Vite Vite. Confirmed exploited in the wild. Federal remediation due 14 December.",
+    "cves": [
+      "CVE-2026-140097"
+    ],
+    "scored_at": "2026-12-12T04:46:54.425373Z"
+  },
   "kev:CVE-2026-142748": {
     "id": "kev:CVE-2026-142748",
     "source": "kev",
