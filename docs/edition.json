@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T04:46:55.238584582Z",
+  "generated": "2026-12-12T23:30:23.002027826Z",
   "edition": 141,
   "name": "SIGINT",
   "mark": "^C",
@@ -48,6 +48,22 @@
       "scored_at": "2026-12-11T09:55:09.793342037Z"
     },
     {
+      "id": "kev:CVE-2026-147577",
+      "source": "kev",
+      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "published": "2026-12-10T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Fortinet FortiAnalyzer and FortiManager. Confirmed exploited in the wild. Federal remediation due 13 December.",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "scored_at": "2026-12-10T19:03:00.423887242Z"
+    },
+    {
       "id": "kev:CVE-2026-136858",
       "source": "kev",
       "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
@@ -78,22 +94,6 @@
         "CVE-2026-0342"
       ],
       "scored_at": "2026-12-10T19:03:00.423889413Z"
-    },
-    {
-      "id": "kev:CVE-2026-147577",
-      "source": "kev",
-      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "published": "2026-12-10T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Fortinet FortiAnalyzer and FortiManager. Confirmed exploited in the wild. Federal remediation due 13 December.",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "scored_at": "2026-12-10T19:03:00.423887242Z"
     }
   ],
   "noise": null
