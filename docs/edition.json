@@ -1,36 +1,15 @@
 {
-  "generated": "2026-12-13T10:48:29.139025765Z",
-  "edition": 142,
+  "generated": "2026-12-14T02:55:32.973200125Z",
+  "edition": 143,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 1,
-    "by_source": {
-      "kev": 1
-    },
-    "by_quadrant": {
-      "STANDING ORDERS": 1
-    }
+    "total": 0,
+    "by_source": {},
+    "by_quadrant": {}
   },
-  "items": [
-    {
-      "id": "kev:CVE-2026-140097",
-      "source": "kev",
-      "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "published": "2026-12-11T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Vite Vite. Confirmed exploited in the wild. Federal remediation due 14 December.",
-      "cves": [
-        "CVE-2026-140097"
-      ],
-      "scored_at": "2026-12-12T04:46:54.425373Z"
-    }
-  ],
+  "items": null,
   "noise": null
 }
