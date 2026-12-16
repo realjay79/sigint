@@ -1,15 +1,52 @@
 {
-  "generated": "2026-12-15T17:38:32.62352127Z",
-  "edition": 144,
+  "generated": "2026-12-16T09:01:47.495332152Z",
+  "edition": 145,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 0,
-    "by_source": {},
-    "by_quadrant": {}
+    "total": 2,
+    "by_source": {
+      "kev": 2
+    },
+    "by_quadrant": {
+      "STANDING ORDERS": 2
+    }
   },
-  "items": null,
+  "items": [
+    {
+      "id": "kev:CVE-2026-142119",
+      "source": "kev",
+      "title": "CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "published": "2026-12-15T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "ONLYOFFICE Workspace. Confirmed exploited in the wild. Federal remediation due 18 December.",
+      "cves": [
+        "CVE-2026-142119"
+      ],
+      "scored_at": "2026-12-16T09:01:46.876851459Z"
+    },
+    {
+      "id": "kev:CVE-2026-123903",
+      "source": "kev",
+      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "published": "2026-12-15T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Broadcom VMware vCenter Server. Confirmed exploited in the wild. Federal remediation due 18 December.",
+      "cves": [
+        "CVE-2026-123903"
+      ],
+      "scored_at": "2026-12-16T09:01:46.876854504Z"
+    }
+  ],
   "noise": null
 }
