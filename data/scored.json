@@ -1,4 +1,52 @@
 {
+  "kev:CVE-2022-0342": {
+    "id": "kev:CVE-2022-0342",
+    "source": "kev",
+    "title": "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Zyxel Multiple Firewalls. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2022-0342"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445339819Z"
+  },
+  "kev:CVE-2022-26771": {
+    "id": "kev:CVE-2022-26771",
+    "source": "kev",
+    "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Apple Multiple Products. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2022-26771"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445307407Z"
+  },
+  "kev:CVE-2022-32793": {
+    "id": "kev:CVE-2022-32793",
+    "source": "kev",
+    "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Apple Multiple Products. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2022-32793"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445305551Z"
+  },
   "kev:CVE-2023-25914": {
     "id": "kev:CVE-2023-25914",
     "source": "kev",
@@ -31,6 +79,22 @@
     ],
     "scored_at": "2026-11-25T23:53:47.460669112Z"
   },
+  "kev:CVE-2023-45648": {
+    "id": "kev:CVE-2023-45648",
+    "source": "kev",
+    "title": "CVE-2023-45648 — Apache Tomcat Improper Input Validation Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Apache Tomcat. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2023-45648"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445338315Z"
+  },
   "kev:CVE-2024-10441": {
     "id": "kev:CVE-2024-10441",
     "source": "kev",
@@ -46,6 +110,102 @@
       "CVE-2024-10441"
     ],
     "scored_at": "2026-11-18T22:46:16.244262509Z"
+  },
+  "kev:CVE-2024-25608": {
+    "id": "kev:CVE-2024-25608",
+    "source": "kev",
+    "title": "CVE-2024-25608 — Liferay Portal and DXP Open Redirect Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Liferay Portal and DXP. Confirmed exploited in the wild. Federal remediation due 30 December.",
+    "cves": [
+      "CVE-2024-25608"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445331882Z"
+  },
+  "kev:CVE-2024-3157": {
+    "id": "kev:CVE-2024-3157",
+    "source": "kev",
+    "title": "CVE-2024-3157 — Google Chromium Out-of-Bounds Write Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Google Chromium. Confirmed exploited in the wild. Federal remediation due 30 December.",
+    "cves": [
+      "CVE-2024-3157"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445309405Z"
+  },
+  "kev:CVE-2024-37152": {
+    "id": "kev:CVE-2024-37152",
+    "source": "kev",
+    "title": "CVE-2024-37152 — Argo Project Argo CD Improper Authentication Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Argo Project Argo CD. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2024-37152"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445333835Z"
+  },
+  "kev:CVE-2024-38474": {
+    "id": "kev:CVE-2024-38474",
+    "source": "kev",
+    "title": "CVE-2024-38474 — Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Apache HTTP Server. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2024-38474"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445330542Z"
+  },
+  "kev:CVE-2025-29927": {
+    "id": "kev:CVE-2025-29927",
+    "source": "kev",
+    "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Vercel Next.js. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445312898Z"
+  },
+  "kev:CVE-2025-4123": {
+    "id": "kev:CVE-2025-4123",
+    "source": "kev",
+    "title": "CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Grafana Grafana. Confirmed exploited in the wild. Federal remediation due 30 December.",
+    "cves": [
+      "CVE-2025-4123"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445325932Z"
   },
   "kev:CVE-2025-41450": {
     "id": "kev:CVE-2025-41450",
@@ -78,6 +238,70 @@
       "CVE-2025-42884"
     ],
     "scored_at": "2026-11-20T22:26:13.203396162Z"
+  },
+  "kev:CVE-2025-4388": {
+    "id": "kev:CVE-2025-4388",
+    "source": "kev",
+    "title": "CVE-2025-4388 — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Liferay Portal and DXP. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2025-4388"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445327046Z"
+  },
+  "kev:CVE-2025-4576": {
+    "id": "kev:CVE-2025-4576",
+    "source": "kev",
+    "title": "CVE-2025-4576 — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Liferay Portal and DXP. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2025-4576"
+    ],
+    "scored_at": "2026-12-16T20:35:26.44532452Z"
+  },
+  "kev:CVE-2025-46337": {
+    "id": "kev:CVE-2025-46337",
+    "source": "kev",
+    "title": "CVE-2025-46337 — ADOdb SQL Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "ADOdb ADOdb. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2025-46337"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445328758Z"
+  },
+  "kev:CVE-2025-54249": {
+    "id": "kev:CVE-2025-54249",
+    "source": "kev",
+    "title": "CVE-2025-54249 — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Adobe Experience Manager. Confirmed exploited in the wild. Federal remediation due 30 December.",
+    "cves": [
+      "CVE-2025-54249"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445321355Z"
   },
   "kev:CVE-2026-0342": {
     "id": "kev:CVE-2026-0342",
@@ -142,6 +366,22 @@
       "CVE-2026-115731"
     ],
     "scored_at": "2026-11-18T01:57:27.697646506Z"
+  },
+  "kev:CVE-2026-120017": {
+    "id": "kev:CVE-2026-120017",
+    "source": "kev",
+    "title": "CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "SAP NetWeaver AS ABAP and ABAP Platform. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445311621Z"
   },
   "kev:CVE-2026-120705": {
     "id": "kev:CVE-2026-120705",
@@ -238,6 +478,22 @@
       "CVE-2026-129448"
     ],
     "scored_at": "2026-11-20T22:26:13.203390251Z"
+  },
+  "kev:CVE-2026-131524": {
+    "id": "kev:CVE-2026-131524",
+    "source": "kev",
+    "title": "CVE-2026-131524 — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445343663Z"
   },
   "kev:CVE-2026-131530": {
     "id": "kev:CVE-2026-131530",
@@ -511,6 +767,22 @@
     ],
     "scored_at": "2026-12-16T09:01:46.876851459Z"
   },
+  "kev:CVE-2026-142383": {
+    "id": "kev:CVE-2026-142383",
+    "source": "kev",
+    "title": "CVE-2026-142383 — Fortinet FortiWeb Path Traversal Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Fortinet FortiWeb. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445341144Z"
+  },
   "kev:CVE-2026-142748": {
     "id": "kev:CVE-2026-142748",
     "source": "kev",
@@ -623,6 +895,22 @@
     ],
     "scored_at": "2026-11-18T22:46:16.244265304Z"
   },
+  "kev:CVE-2026-41225": {
+    "id": "kev:CVE-2026-41225",
+    "source": "kev",
+    "title": "CVE-2026-41225 — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "F5 BIG-IP. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-41225"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445319772Z"
+  },
   "kev:CVE-2026-52910": {
     "id": "kev:CVE-2026-52910",
     "source": "kev",
@@ -638,6 +926,38 @@
       "CVE-2026-52910"
     ],
     "scored_at": "2026-12-10T01:57:22.290753415Z"
+  },
+  "kev:CVE-2026-58072": {
+    "id": "kev:CVE-2026-58072",
+    "source": "kev",
+    "title": "CVE-2026-58072 — Veeam Service Provider Console Path Traversal Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Veeam Service Provider Console. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445316569Z"
+  },
+  "kev:CVE-2026-58073": {
+    "id": "kev:CVE-2026-58073",
+    "source": "kev",
+    "title": "CVE-2026-58073 — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Veeam Service Provider Console. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-58073"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445318043Z"
   },
   "kev:CVE-2026-61500": {
     "id": "kev:CVE-2026-61500",
@@ -702,6 +1022,22 @@
       "CVE-2026-80326"
     ],
     "scored_at": "2026-12-04T20:04:55.620681957Z"
+  },
+  "kev:CVE-2026-86934": {
+    "id": "kev:CVE-2026-86934",
+    "source": "kev",
+    "title": "CVE-2026-86934 — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Claris FileMaker Server. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-86934"
+    ],
+    "scored_at": "2026-12-16T20:35:26.445315011Z"
   },
   "kev:CVE-2026-87887": {
     "id": "kev:CVE-2026-87887",
