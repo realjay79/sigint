@@ -351,22 +351,6 @@
     ],
     "scored_at": "2026-12-11T09:55:09.793342037Z"
   },
-  "kev:CVE-2026-115731": {
-    "id": "kev:CVE-2026-115731",
-    "source": "kev",
-    "title": "CVE-2026-115731 — Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-    "published": "2026-11-17T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Perforce Puppet Enterprise. Confirmed exploited in the wild. Federal remediation due 1 December.",
-    "cves": [
-      "CVE-2026-115731"
-    ],
-    "scored_at": "2026-11-18T01:57:27.697646506Z"
-  },
   "kev:CVE-2026-120017": {
     "id": "kev:CVE-2026-120017",
     "source": "kev",
@@ -830,6 +814,22 @@
       "CVE-2026-145693"
     ],
     "scored_at": "2026-12-07T21:10:58.963271121Z"
+  },
+  "kev:CVE-2026-145705": {
+    "id": "kev:CVE-2026-145705",
+    "source": "kev",
+    "title": "CVE-2026-145705 — Microsoft Windows Out-of-bounds Read Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+    "published": "2026-12-16T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Microsoft Windows. Confirmed exploited in the wild. Federal remediation due 19 December.",
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "scored_at": "2026-12-17T03:54:36.695116954Z"
   },
   "kev:CVE-2026-145717": {
     "id": "kev:CVE-2026-145717",
