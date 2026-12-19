@@ -1,41 +1,25 @@
 {
-  "generated": "2026-12-18T23:14:24.376827418Z",
-  "edition": 147,
+  "generated": "2026-12-19T03:06:18.892942271Z",
+  "edition": 148,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 25,
+    "total": 13,
     "by_source": {
-      "kev": 25
+      "kev": 13
     },
     "by_quadrant": {
-      "STANDING ORDERS": 25
+      "STANDING ORDERS": 13
     }
   },
   "items": [
     {
-      "id": "kev:CVE-2026-152070",
+      "id": "kev:CVE-2026-155111",
       "source": "kev",
-      "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "published": "2026-12-18T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
-      "cves": [
-        "CVE-2026-152070"
-      ],
-      "scored_at": "2026-12-18T23:14:23.727337309Z"
-    },
-    {
-      "id": "kev:CVE-2026-146859",
-      "source": "kev",
-      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "title": "CVE-2026-155111 — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
@@ -43,41 +27,25 @@
       "quadrant": "STANDING ORDERS",
       "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-146859"
+        "CVE-2026-155111"
       ],
-      "scored_at": "2026-12-18T23:14:23.727345976Z"
+      "scored_at": "2026-12-18T23:14:23.727349267Z"
     },
     {
-      "id": "kev:CVE-2026-146879",
+      "id": "kev:CVE-2026-146868",
       "source": "kev",
-      "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "dek": "Mitel MiCollab and MiVoice. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-146879"
+        "CVE-2026-146868"
       ],
-      "scored_at": "2026-12-18T23:14:23.727341593Z"
-    },
-    {
-      "id": "kev:CVE-2026-146888",
-      "source": "kev",
-      "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-      "published": "2026-12-18T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
-      "cves": [
-        "CVE-2026-146888"
-      ],
-      "scored_at": "2026-12-18T23:14:23.727340188Z"
+      "scored_at": "2026-12-18T23:14:23.727344955Z"
     },
     {
       "id": "kev:CVE-2026-146857",
@@ -96,10 +64,10 @@
       "scored_at": "2026-12-18T23:14:23.727346981Z"
     },
     {
-      "id": "kev:CVE-2026-155112",
+      "id": "kev:CVE-2026-146888",
       "source": "kev",
-      "title": "CVE-2026-155112 — Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "title": "CVE-2026-146888 — Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
@@ -107,9 +75,57 @@
       "quadrant": "STANDING ORDERS",
       "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-155112"
+        "CVE-2026-146888"
       ],
-      "scored_at": "2026-12-18T23:14:23.727351745Z"
+      "scored_at": "2026-12-18T23:14:23.727340188Z"
+    },
+    {
+      "id": "kev:CVE-2026-152070",
+      "source": "kev",
+      "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2026-152070"
+      ],
+      "scored_at": "2026-12-18T23:14:23.727337309Z"
+    },
+    {
+      "id": "kev:CVE-2026-146879",
+      "source": "kev",
+      "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "cves": [
+        "CVE-2026-146879"
+      ],
+      "scored_at": "2026-12-18T23:14:23.727341593Z"
+    },
+    {
+      "id": "kev:CVE-2026-146859",
+      "source": "kev",
+      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "cves": [
+        "CVE-2026-146859"
+      ],
+      "scored_at": "2026-12-18T23:14:23.727345976Z"
     },
     {
       "id": "kev:CVE-2026-152079",
@@ -144,26 +160,10 @@
       "scored_at": "2026-12-18T23:14:23.727347876Z"
     },
     {
-      "id": "kev:CVE-2026-146868",
+      "id": "kev:CVE-2026-155112",
       "source": "kev",
-      "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "published": "2026-12-18T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab and MiVoice. Confirmed exploited in the wild. Federal remediation due 21 December.",
-      "cves": [
-        "CVE-2026-146868"
-      ],
-      "scored_at": "2026-12-18T23:14:23.727344955Z"
-    },
-    {
-      "id": "kev:CVE-2026-155111",
-      "source": "kev",
-      "title": "CVE-2026-155111 — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "title": "CVE-2026-155112 — Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
@@ -171,9 +171,9 @@
       "quadrant": "STANDING ORDERS",
       "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-155111"
+        "CVE-2026-155112"
       ],
-      "scored_at": "2026-12-18T23:14:23.727349267Z"
+      "scored_at": "2026-12-18T23:14:23.727351745Z"
     },
     {
       "id": "kev:CVE-2026-154269",
@@ -222,198 +222,6 @@
         "CVE-2026-133146"
       ],
       "scored_at": "2026-12-17T23:15:50.147193511Z"
-    },
-    {
-      "id": "kev:CVE-2026-131524",
-      "source": "kev",
-      "title": "CVE-2026-131524 — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-131524"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445343663Z"
-    },
-    {
-      "id": "kev:CVE-2025-29927",
-      "source": "kev",
-      "title": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Vercel Next.js. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2025-29927"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445312898Z"
-    },
-    {
-      "id": "kev:CVE-2024-38474",
-      "source": "kev",
-      "title": "CVE-2024-38474 — Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Apache HTTP Server. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2024-38474"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445330542Z"
-    },
-    {
-      "id": "kev:CVE-2026-58072",
-      "source": "kev",
-      "title": "CVE-2026-58072 — Veeam Service Provider Console Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Veeam Service Provider Console. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-58072"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445316569Z"
-    },
-    {
-      "id": "kev:CVE-2026-120017",
-      "source": "kev",
-      "title": "CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "SAP NetWeaver AS ABAP and ABAP Platform. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-120017"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445311621Z"
-    },
-    {
-      "id": "kev:CVE-2026-142383",
-      "source": "kev",
-      "title": "CVE-2026-142383 — Fortinet FortiWeb Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Fortinet FortiWeb. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-142383"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445341144Z"
-    },
-    {
-      "id": "kev:CVE-2022-32793",
-      "source": "kev",
-      "title": "CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Apple Multiple Products. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2022-32793"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445305551Z"
-    },
-    {
-      "id": "kev:CVE-2025-46337",
-      "source": "kev",
-      "title": "CVE-2025-46337 — ADOdb SQL Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "ADOdb ADOdb. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2025-46337"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445328758Z"
-    },
-    {
-      "id": "kev:CVE-2024-3157",
-      "source": "kev",
-      "title": "CVE-2024-3157 — Google Chromium Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Google Chromium. Confirmed exploited in the wild. Federal remediation due 30 December.",
-      "cves": [
-        "CVE-2024-3157"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445309405Z"
-    },
-    {
-      "id": "kev:CVE-2026-41225",
-      "source": "kev",
-      "title": "CVE-2026-41225 — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "F5 BIG-IP. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-41225"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445319772Z"
-    },
-    {
-      "id": "kev:CVE-2026-86934",
-      "source": "kev",
-      "title": "CVE-2026-86934 — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Claris FileMaker Server. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2026-86934"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445315011Z"
-    },
-    {
-      "id": "kev:CVE-2022-26771",
-      "source": "kev",
-      "title": "CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "published": "2026-12-16T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Apple Multiple Products. Confirmed exploited in the wild. Federal remediation due 19 December.",
-      "cves": [
-        "CVE-2022-26771"
-      ],
-      "scored_at": "2026-12-16T20:35:26.445307407Z"
     }
   ],
   "noise": null
