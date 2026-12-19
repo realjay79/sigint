@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:15:33.531762671Z",
+  "generated": "2026-12-19T22:39:31.115921114Z",
   "edition": 148,
   "name": "SIGINT",
   "mark": "^C",
@@ -16,20 +16,36 @@
   },
   "items": [
     {
-      "id": "kev:CVE-2026-146868",
+      "id": "kev:CVE-2026-146879",
       "source": "kev",
-      "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab and MiVoice. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-146868"
+        "CVE-2026-146879"
       ],
-      "scored_at": "2026-12-18T23:14:23.727344955Z"
+      "scored_at": "2026-12-18T23:14:23.727341593Z"
+    },
+    {
+      "id": "kev:CVE-2026-155117",
+      "source": "kev",
+      "title": "CVE-2026-155117 — Mitel MiCollab Untrusted Search Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "cves": [
+        "CVE-2026-155117"
+      ],
+      "scored_at": "2026-12-18T23:14:23.727347876Z"
     },
     {
       "id": "kev:CVE-2026-155112",
@@ -48,20 +64,36 @@
       "scored_at": "2026-12-18T23:14:23.727351745Z"
     },
     {
-      "id": "kev:CVE-2026-152079",
+      "id": "kev:CVE-2026-146859",
       "source": "kev",
-      "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
       "cves": [
-        "CVE-2026-152079"
+        "CVE-2026-146859"
       ],
-      "scored_at": "2026-12-18T23:14:23.72733906Z"
+      "scored_at": "2026-12-18T23:14:23.727345976Z"
+    },
+    {
+      "id": "kev:CVE-2026-146868",
+      "source": "kev",
+      "title": "CVE-2026-146868 — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Mitel MiCollab and MiVoice. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "cves": [
+        "CVE-2026-146868"
+      ],
+      "scored_at": "2026-12-18T23:14:23.727344955Z"
     },
     {
       "id": "kev:CVE-2026-146888",
@@ -80,22 +112,6 @@
       "scored_at": "2026-12-18T23:14:23.727340188Z"
     },
     {
-      "id": "kev:CVE-2026-152070",
-      "source": "kev",
-      "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "published": "2026-12-18T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
-      "cves": [
-        "CVE-2026-152070"
-      ],
-      "scored_at": "2026-12-18T23:14:23.727337309Z"
-    },
-    {
       "id": "kev:CVE-2026-146857",
       "source": "kev",
       "title": "CVE-2026-146857 — Mitel MiCollab SQL Injection Vulnerability",
@@ -110,6 +126,22 @@
         "CVE-2026-146857"
       ],
       "scored_at": "2026-12-18T23:14:23.727346981Z"
+    },
+    {
+      "id": "kev:CVE-2026-152079",
+      "source": "kev",
+      "title": "CVE-2026-152079 — Acronis Backup OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "published": "2026-12-18T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2026-152079"
+      ],
+      "scored_at": "2026-12-18T23:14:23.72733906Z"
     },
     {
       "id": "kev:CVE-2026-155111",
@@ -128,52 +160,36 @@
       "scored_at": "2026-12-18T23:14:23.727349267Z"
     },
     {
-      "id": "kev:CVE-2026-146879",
+      "id": "kev:CVE-2026-152070",
       "source": "kev",
-      "title": "CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "title": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
       "published": "2026-12-18T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "dek": "Acronis Acronis Backup. Confirmed exploited in the wild. Federal remediation due 1 January.",
       "cves": [
-        "CVE-2026-146879"
+        "CVE-2026-152070"
       ],
-      "scored_at": "2026-12-18T23:14:23.727341593Z"
+      "scored_at": "2026-12-18T23:14:23.727337309Z"
     },
     {
-      "id": "kev:CVE-2026-146859",
+      "id": "kev:CVE-2026-154269",
       "source": "kev",
-      "title": "CVE-2026-146859 — Mitel MiCollab OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-      "published": "2026-12-18T00:00:00Z",
+      "title": "CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "published": "2026-12-17T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
+      "dek": "Drupal Core. Confirmed exploited in the wild. Federal remediation due 20 December.",
       "cves": [
-        "CVE-2026-146859"
+        "CVE-2026-154269"
       ],
-      "scored_at": "2026-12-18T23:14:23.727345976Z"
-    },
-    {
-      "id": "kev:CVE-2026-155117",
-      "source": "kev",
-      "title": "CVE-2026-155117 — Mitel MiCollab Untrusted Search Path Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-      "published": "2026-12-18T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Mitel MiCollab. Confirmed exploited in the wild. Federal remediation due 21 December.",
-      "cves": [
-        "CVE-2026-155117"
-      ],
-      "scored_at": "2026-12-18T23:14:23.727347876Z"
+      "scored_at": "2026-12-17T23:15:50.147191528Z"
     },
     {
       "id": "kev:CVE-2026-151754",
@@ -206,22 +222,6 @@
         "CVE-2026-133146"
       ],
       "scored_at": "2026-12-17T23:15:50.147193511Z"
-    },
-    {
-      "id": "kev:CVE-2026-154269",
-      "source": "kev",
-      "title": "CVE-2026-154269 — Drupal Core Missing Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "published": "2026-12-17T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Drupal Core. Confirmed exploited in the wild. Federal remediation due 20 December.",
-      "cves": [
-        "CVE-2026-154269"
-      ],
-      "scored_at": "2026-12-17T23:15:50.147191528Z"
     }
   ],
   "noise": null
