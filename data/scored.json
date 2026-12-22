@@ -655,6 +655,22 @@
     ],
     "scored_at": "2026-12-10T19:03:00.42388372Z"
   },
+  "kev:CVE-2026-138442": {
+    "id": "kev:CVE-2026-138442",
+    "source": "kev",
+    "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+    "published": "2026-12-22T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "ServiceNow ServiceNow AI Platform. Confirmed exploited in the wild. Federal remediation due 25 December.",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "scored_at": "2026-12-22T21:09:58.994477835Z"
+  },
   "kev:CVE-2026-139934": {
     "id": "kev:CVE-2026-139934",
     "source": "kev",
@@ -750,6 +766,22 @@
       "CVE-2026-144435"
     ],
     "scored_at": "2026-12-10T01:57:22.290761527Z"
+  },
+  "kev:CVE-2026-145459": {
+    "id": "kev:CVE-2026-145459",
+    "source": "kev",
+    "title": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+    "published": "2026-12-22T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Apple iOS and iPadOS. Confirmed exploited in the wild. Federal remediation due 25 December.",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "scored_at": "2026-12-22T21:09:58.994480559Z"
   },
   "kev:CVE-2026-145693": {
     "id": "kev:CVE-2026-145693",
