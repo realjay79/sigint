@@ -1,35 +1,83 @@
 {
-  "generated": "2026-12-23T15:20:58.686264343Z",
+  "generated": "2026-12-23T20:58:41.760127747Z",
   "edition": 152,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 2,
+    "total": 6,
     "by_source": {
-      "kev": 2
+      "kev": 6
     },
     "by_quadrant": {
-      "STANDING ORDERS": 2
+      "STANDING ORDERS": 6
     }
   },
   "items": [
     {
-      "id": "kev:CVE-2026-138442",
+      "id": "kev:CVE-2026-156442",
       "source": "kev",
-      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-      "published": "2026-12-22T00:00:00Z",
+      "title": "CVE-2026-156442 — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "published": "2026-12-23T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "ServiceNow ServiceNow AI Platform. Confirmed exploited in the wild. Federal remediation due 25 December.",
+      "dek": "Quantum CatDV. Confirmed exploited in the wild. Federal remediation due 26 December.",
       "cves": [
-        "CVE-2026-138442"
+        "CVE-2026-156442"
       ],
-      "scored_at": "2026-12-22T21:09:58.994477835Z"
+      "scored_at": "2026-12-23T20:58:41.36197666Z"
+    },
+    {
+      "id": "kev:CVE-2026-144980",
+      "source": "kev",
+      "title": "CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "published": "2026-12-23T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 26 December.",
+      "cves": [
+        "CVE-2026-144980"
+      ],
+      "scored_at": "2026-12-23T20:58:41.361983393Z"
+    },
+    {
+      "id": "kev:CVE-2026-156441",
+      "source": "kev",
+      "title": "CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "published": "2026-12-23T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Quantum CatDV. Confirmed exploited in the wild. Federal remediation due 26 December.",
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "scored_at": "2026-12-23T20:58:41.361979766Z"
+    },
+    {
+      "id": "kev:CVE-2026-125615",
+      "source": "kev",
+      "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "published": "2026-12-23T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 26 December.",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "scored_at": "2026-12-23T20:58:41.36198184Z"
     },
     {
       "id": "kev:CVE-2026-145459",
@@ -46,6 +94,22 @@
         "CVE-2026-145459"
       ],
       "scored_at": "2026-12-22T21:09:58.994480559Z"
+    },
+    {
+      "id": "kev:CVE-2026-138442",
+      "source": "kev",
+      "title": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "published": "2026-12-22T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "ServiceNow ServiceNow AI Platform. Confirmed exploited in the wild. Federal remediation due 25 December.",
+      "cves": [
+        "CVE-2026-138442"
+      ],
+      "scored_at": "2026-12-22T21:09:58.994477835Z"
     }
   ],
   "noise": null
