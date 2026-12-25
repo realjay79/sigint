@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T11:14:55.65685077Z",
+  "generated": "2026-12-25T18:04:45.248396593Z",
   "edition": 154,
   "name": "SIGINT",
   "mark": "^C",
@@ -32,22 +32,6 @@
       "scored_at": "2026-12-23T20:58:41.361983393Z"
     },
     {
-      "id": "kev:CVE-2026-125615",
-      "source": "kev",
-      "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "published": "2026-12-23T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 26 December.",
-      "cves": [
-        "CVE-2026-125615"
-      ],
-      "scored_at": "2026-12-23T20:58:41.36198184Z"
-    },
-    {
       "id": "kev:CVE-2026-156442",
       "source": "kev",
       "title": "CVE-2026-156442 — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -62,6 +46,22 @@
         "CVE-2026-156442"
       ],
       "scored_at": "2026-12-23T20:58:41.36197666Z"
+    },
+    {
+      "id": "kev:CVE-2026-125615",
+      "source": "kev",
+      "title": "CVE-2026-125615 — Six Apart Movable Type OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "published": "2026-12-23T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 26 December.",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "scored_at": "2026-12-23T20:58:41.36198184Z"
     },
     {
       "id": "kev:CVE-2026-156441",
