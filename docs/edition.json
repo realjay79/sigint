@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T03:52:26.588918629Z",
+  "generated": "2026-12-25T11:14:55.65685077Z",
   "edition": 154,
   "name": "SIGINT",
   "mark": "^C",
@@ -48,22 +48,6 @@
       "scored_at": "2026-12-23T20:58:41.36198184Z"
     },
     {
-      "id": "kev:CVE-2026-156441",
-      "source": "kev",
-      "title": "CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-      "published": "2026-12-23T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Quantum CatDV. Confirmed exploited in the wild. Federal remediation due 26 December.",
-      "cves": [
-        "CVE-2026-156441"
-      ],
-      "scored_at": "2026-12-23T20:58:41.361979766Z"
-    },
-    {
       "id": "kev:CVE-2026-156442",
       "source": "kev",
       "title": "CVE-2026-156442 — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
@@ -78,6 +62,22 @@
         "CVE-2026-156442"
       ],
       "scored_at": "2026-12-23T20:58:41.36197666Z"
+    },
+    {
+      "id": "kev:CVE-2026-156441",
+      "source": "kev",
+      "title": "CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "published": "2026-12-23T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Quantum CatDV. Confirmed exploited in the wild. Federal remediation due 26 December.",
+      "cves": [
+        "CVE-2026-156441"
+      ],
+      "scored_at": "2026-12-23T20:58:41.361979766Z"
     }
   ],
   "noise": null
