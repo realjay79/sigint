@@ -1,15 +1,68 @@
 {
-  "generated": "2026-12-28T12:40:16.675784894Z",
-  "edition": 157,
+  "generated": "2026-12-29T00:21:43.43193165Z",
+  "edition": 158,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 0,
-    "by_source": {},
-    "by_quadrant": {}
+    "total": 3,
+    "by_source": {
+      "kev": 3
+    },
+    "by_quadrant": {
+      "STANDING ORDERS": 3
+    }
   },
-  "items": null,
+  "items": [
+    {
+      "id": "kev:CVE-2026-152654",
+      "source": "kev",
+      "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "published": "2026-12-28T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "SonicWall SMA1000 Appliances. Confirmed exploited in the wild. Federal remediation due 31 December.",
+      "cves": [
+        "CVE-2026-152654"
+      ],
+      "scored_at": "2026-12-29T00:21:42.699260909Z"
+    },
+    {
+      "id": "kev:CVE-2026-139968",
+      "source": "kev",
+      "title": "CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "published": "2026-12-28T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 31 December.",
+      "cves": [
+        "CVE-2026-139968"
+      ],
+      "scored_at": "2026-12-29T00:21:42.699264179Z"
+    },
+    {
+      "id": "kev:CVE-2026-155261",
+      "source": "kev",
+      "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "published": "2026-12-28T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Rocket Software Rocket Terminal Emulator. Confirmed exploited in the wild. Federal remediation due 31 December.",
+      "cves": [
+        "CVE-2026-155261"
+      ],
+      "scored_at": "2026-12-29T00:21:42.699266983Z"
+    }
+  ],
   "noise": null
 }
