@@ -1,20 +1,84 @@
 {
-  "generated": "2026-12-29T11:50:36.588327334Z",
+  "generated": "2026-12-29T19:23:42.87539649Z",
   "edition": 158,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 3,
+    "total": 7,
     "by_source": {
-      "kev": 3
+      "kev": 7
     },
     "by_quadrant": {
-      "STANDING ORDERS": 3
+      "STANDING ORDERS": 7
     }
   },
   "items": [
+    {
+      "id": "kev:CVE-2026-149358",
+      "source": "kev",
+      "title": "CVE-2026-149358 — CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "published": "2026-12-29T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "CAREL boss Supervisors. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2026-149358"
+      ],
+      "scored_at": "2026-12-29T19:23:42.083945122Z"
+    },
+    {
+      "id": "kev:CVE-2020-15175",
+      "source": "kev",
+      "title": "CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "published": "2026-12-29T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "GLPI Project / Teclib GLPI. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2020-15175"
+      ],
+      "scored_at": "2026-12-29T19:23:42.083943323Z"
+    },
+    {
+      "id": "kev:CVE-2026-161211",
+      "source": "kev",
+      "title": "CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "published": "2026-12-29T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Validator Nu.Validator. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2026-161211"
+      ],
+      "scored_at": "2026-12-29T19:23:42.083937536Z"
+    },
+    {
+      "id": "kev:CVE-2026-52728",
+      "source": "kev",
+      "title": "CVE-2026-52728 — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "published": "2026-12-29T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "pluginsGLPI GenericObject. Confirmed exploited in the wild. Federal remediation due 1 January.",
+      "cves": [
+        "CVE-2026-52728"
+      ],
+      "scored_at": "2026-12-29T19:23:42.083941069Z"
+    },
     {
       "id": "kev:CVE-2026-152654",
       "source": "kev",
