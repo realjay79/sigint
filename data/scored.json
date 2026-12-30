@@ -303,22 +303,6 @@
     ],
     "scored_at": "2026-12-16T09:01:46.876854504Z"
   },
-  "kev:CVE-2026-125160": {
-    "id": "kev:CVE-2026-125160",
-    "source": "kev",
-    "title": "CVE-2026-125160 — TYPO3 CMS Information Disclosure Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-    "published": "2026-11-30T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "TYPO3 TYPO3 CMS. Confirmed exploited in the wild. Federal remediation due 14 December.",
-    "cves": [
-      "CVE-2026-125160"
-    ],
-    "scored_at": "2026-11-30T20:38:30.308699173Z"
-  },
   "kev:CVE-2026-125615": {
     "id": "kev:CVE-2026-125615",
     "source": "kev",
@@ -1006,22 +990,6 @@
       "CVE-2026-58073"
     ],
     "scored_at": "2026-12-16T20:35:26.445318043Z"
-  },
-  "kev:CVE-2026-61500": {
-    "id": "kev:CVE-2026-61500",
-    "source": "kev",
-    "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-    "published": "2026-11-30T00:00:00Z",
-    "novelty": 3,
-    "actionability": 5,
-    "score": 8,
-    "quadrant": "STANDING ORDERS",
-    "dek": "Rejetto HTTP File Server (HFS). Confirmed exploited in the wild. Federal remediation due 3 December.",
-    "cves": [
-      "CVE-2026-61500"
-    ],
-    "scored_at": "2026-11-30T20:38:30.308702909Z"
   },
   "kev:CVE-2026-80325": {
     "id": "kev:CVE-2026-80325",
