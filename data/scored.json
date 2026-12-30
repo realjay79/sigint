@@ -271,6 +271,38 @@
     ],
     "scored_at": "2026-12-11T09:55:09.793342037Z"
   },
+  "kev:CVE-2026-107101": {
+    "id": "kev:CVE-2026-107101",
+    "source": "kev",
+    "title": "CVE-2026-107101 — Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644959007Z"
+  },
+  "kev:CVE-2026-107105": {
+    "id": "kev:CVE-2026-107105",
+    "source": "kev",
+    "title": "CVE-2026-107105 — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-107105"
+    ],
+    "scored_at": "2026-12-30T18:52:05.64495429Z"
+  },
   "kev:CVE-2026-120017": {
     "id": "kev:CVE-2026-120017",
     "source": "kev",
@@ -366,6 +398,22 @@
       "CVE-2026-133146"
     ],
     "scored_at": "2026-12-17T23:15:50.147193511Z"
+  },
+  "kev:CVE-2026-13403": {
+    "id": "kev:CVE-2026-13403",
+    "source": "kev",
+    "title": "CVE-2026-13403 — Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-13403"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644957835Z"
   },
   "kev:CVE-2026-136858": {
     "id": "kev:CVE-2026-136858",
@@ -703,6 +751,22 @@
     ],
     "scored_at": "2026-12-29T19:23:42.083945122Z"
   },
+  "kev:CVE-2026-149566": {
+    "id": "kev:CVE-2026-149566",
+    "source": "kev",
+    "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "Broadcom VMware vCenter. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-149566"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644956283Z"
+  },
   "kev:CVE-2026-151754": {
     "id": "kev:CVE-2026-151754",
     "source": "kev",
@@ -879,6 +943,54 @@
     ],
     "scored_at": "2026-12-23T20:58:41.36197666Z"
   },
+  "kev:CVE-2026-160616": {
+    "id": "kev:CVE-2026-160616",
+    "source": "kev",
+    "title": "CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+    "cves": [
+      "CVE-2026-160616"
+    ],
+    "scored_at": "2026-12-30T18:52:05.64496116Z"
+  },
+  "kev:CVE-2026-160618": {
+    "id": "kev:CVE-2026-160618",
+    "source": "kev",
+    "title": "CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+    "cves": [
+      "CVE-2026-160618"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644962302Z"
+  },
+  "kev:CVE-2026-160619": {
+    "id": "kev:CVE-2026-160619",
+    "source": "kev",
+    "title": "CVE-2026-160619 — PaperCut MF Deserialization of Untrusted Data Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "PaperCut MF. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-160619"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644963203Z"
+  },
   "kev:CVE-2026-161211": {
     "id": "kev:CVE-2026-161211",
     "source": "kev",
@@ -1054,5 +1166,21 @@
       "CVE-2026-87887"
     ],
     "scored_at": "2026-12-04T10:02:17.510860624Z"
+  },
+  "kev:CVE-2026-94182": {
+    "id": "kev:CVE-2026-94182",
+    "source": "kev",
+    "title": "CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+    "published": "2026-12-30T00:00:00Z",
+    "novelty": 3,
+    "actionability": 5,
+    "score": 8,
+    "quadrant": "STANDING ORDERS",
+    "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 2 January.",
+    "cves": [
+      "CVE-2026-94182"
+    ],
+    "scored_at": "2026-12-30T18:52:05.644960179Z"
   }
 }
