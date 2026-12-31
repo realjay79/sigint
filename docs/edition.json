@@ -1,20 +1,52 @@
 {
-  "generated": "2026-12-30T18:52:06.017917167Z",
-  "edition": 159,
+  "generated": "2026-12-31T00:44:28.105540231Z",
+  "edition": 160,
   "name": "SIGINT",
   "mark": "^C",
   "standfirst": "Security research and practitioner news, scored for novelty and actionability.",
   "colophon": "sigint.wtf — the correct response to most of these CVEs. Scored by machine against a hand-written rubric; ranking is opinion, not fact.",
   "counts": {
-    "total": 15,
+    "total": 12,
     "by_source": {
-      "kev": 15
+      "kev": 12
     },
     "by_quadrant": {
-      "STANDING ORDERS": 15
+      "STANDING ORDERS": 12
     }
   },
   "items": [
+    {
+      "id": "kev:CVE-2026-94182",
+      "source": "kev",
+      "title": "CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 2 January.",
+      "cves": [
+        "CVE-2026-94182"
+      ],
+      "scored_at": "2026-12-30T18:52:05.644960179Z"
+    },
+    {
+      "id": "kev:CVE-2026-160616",
+      "source": "kev",
+      "title": "CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+      "cves": [
+        "CVE-2026-160616"
+      ],
+      "scored_at": "2026-12-30T18:52:05.64496116Z"
+    },
     {
       "id": "kev:CVE-2026-160619",
       "source": "kev",
@@ -30,22 +62,6 @@
         "CVE-2026-160619"
       ],
       "scored_at": "2026-12-30T18:52:05.644963203Z"
-    },
-    {
-      "id": "kev:CVE-2026-149566",
-      "source": "kev",
-      "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Broadcom VMware vCenter. Confirmed exploited in the wild. Federal remediation due 2 January.",
-      "cves": [
-        "CVE-2026-149566"
-      ],
-      "scored_at": "2026-12-30T18:52:05.644956283Z"
     },
     {
       "id": "kev:CVE-2026-107105",
@@ -80,36 +96,20 @@
       "scored_at": "2026-12-30T18:52:05.644957835Z"
     },
     {
-      "id": "kev:CVE-2026-160616",
+      "id": "kev:CVE-2026-160618",
       "source": "kev",
-      "title": "CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "title": "CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
       "published": "2026-12-30T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+      "dek": "PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
       "cves": [
-        "CVE-2026-160616"
+        "CVE-2026-160618"
       ],
-      "scored_at": "2026-12-30T18:52:05.64496116Z"
-    },
-    {
-      "id": "kev:CVE-2026-94182",
-      "source": "kev",
-      "title": "CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 2 January.",
-      "cves": [
-        "CVE-2026-94182"
-      ],
-      "scored_at": "2026-12-30T18:52:05.644960179Z"
+      "scored_at": "2026-12-30T18:52:05.644962302Z"
     },
     {
       "id": "kev:CVE-2026-107101",
@@ -128,36 +128,20 @@
       "scored_at": "2026-12-30T18:52:05.644959007Z"
     },
     {
-      "id": "kev:CVE-2026-160618",
+      "id": "kev:CVE-2026-149566",
       "source": "kev",
-      "title": "CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
       "published": "2026-12-30T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+      "dek": "Broadcom VMware vCenter. Confirmed exploited in the wild. Federal remediation due 2 January.",
       "cves": [
-        "CVE-2026-160618"
+        "CVE-2026-149566"
       ],
-      "scored_at": "2026-12-30T18:52:05.644962302Z"
-    },
-    {
-      "id": "kev:CVE-2026-52728",
-      "source": "kev",
-      "title": "CVE-2026-52728 — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-      "published": "2026-12-29T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "pluginsGLPI GenericObject. Confirmed exploited in the wild. Federal remediation due 1 January.",
-      "cves": [
-        "CVE-2026-52728"
-      ],
-      "scored_at": "2026-12-29T19:23:42.083941069Z"
+      "scored_at": "2026-12-30T18:52:05.644956283Z"
     },
     {
       "id": "kev:CVE-2026-149358",
@@ -176,22 +160,6 @@
       "scored_at": "2026-12-29T19:23:42.083945122Z"
     },
     {
-      "id": "kev:CVE-2020-15175",
-      "source": "kev",
-      "title": "CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-      "published": "2026-12-29T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "GLPI Project / Teclib GLPI. Confirmed exploited in the wild. Federal remediation due 1 January.",
-      "cves": [
-        "CVE-2020-15175"
-      ],
-      "scored_at": "2026-12-29T19:23:42.083943323Z"
-    },
-    {
       "id": "kev:CVE-2026-161211",
       "source": "kev",
       "title": "CVE-2026-161211 — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -208,52 +176,36 @@
       "scored_at": "2026-12-29T19:23:42.083937536Z"
     },
     {
-      "id": "kev:CVE-2026-152654",
+      "id": "kev:CVE-2026-52728",
       "source": "kev",
-      "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-      "published": "2026-12-28T00:00:00Z",
+      "title": "CVE-2026-52728 — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "published": "2026-12-29T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "SonicWall SMA1000 Appliances. Confirmed exploited in the wild. Federal remediation due 31 December.",
+      "dek": "pluginsGLPI GenericObject. Confirmed exploited in the wild. Federal remediation due 1 January.",
       "cves": [
-        "CVE-2026-152654"
+        "CVE-2026-52728"
       ],
-      "scored_at": "2026-12-29T00:21:42.699260909Z"
+      "scored_at": "2026-12-29T19:23:42.083941069Z"
     },
     {
-      "id": "kev:CVE-2026-155261",
+      "id": "kev:CVE-2020-15175",
       "source": "kev",
-      "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-      "published": "2026-12-28T00:00:00Z",
+      "title": "CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "published": "2026-12-29T00:00:00Z",
       "novelty": 3,
       "actionability": 5,
       "score": 8,
       "quadrant": "STANDING ORDERS",
-      "dek": "Rocket Software Rocket Terminal Emulator. Confirmed exploited in the wild. Federal remediation due 31 December.",
+      "dek": "GLPI Project / Teclib GLPI. Confirmed exploited in the wild. Federal remediation due 1 January.",
       "cves": [
-        "CVE-2026-155261"
+        "CVE-2020-15175"
       ],
-      "scored_at": "2026-12-29T00:21:42.699266983Z"
-    },
-    {
-      "id": "kev:CVE-2026-139968",
-      "source": "kev",
-      "title": "CVE-2026-139968 — Six Apart Movable Type Code Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-      "published": "2026-12-28T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Six Apart Movable Type. Confirmed exploited in the wild. Federal remediation due 31 December.",
-      "cves": [
-        "CVE-2026-139968"
-      ],
-      "scored_at": "2026-12-29T00:21:42.699264179Z"
+      "scored_at": "2026-12-29T19:23:42.083943323Z"
     }
   ],
   "noise": null
