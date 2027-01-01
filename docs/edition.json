@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:58:59.664156203Z",
+  "generated": "2027-01-01T19:29:39.267503363Z",
   "edition": 161,
   "name": "SIGINT",
   "mark": "^C",
@@ -32,38 +32,6 @@
       "scored_at": "2026-12-31T19:14:31.224920903Z"
     },
     {
-      "id": "kev:CVE-2026-107101",
-      "source": "kev",
-      "title": "CVE-2026-107101 — Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
-      "cves": [
-        "CVE-2026-107101"
-      ],
-      "scored_at": "2026-12-30T18:52:05.644959007Z"
-    },
-    {
-      "id": "kev:CVE-2026-107105",
-      "source": "kev",
-      "title": "CVE-2026-107105 — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
-      "cves": [
-        "CVE-2026-107105"
-      ],
-      "scored_at": "2026-12-30T18:52:05.64495429Z"
-    },
-    {
       "id": "kev:CVE-2026-160618",
       "source": "kev",
       "title": "CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability",
@@ -78,22 +46,6 @@
         "CVE-2026-160618"
       ],
       "scored_at": "2026-12-30T18:52:05.644962302Z"
-    },
-    {
-      "id": "kev:CVE-2026-149566",
-      "source": "kev",
-      "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "Broadcom VMware vCenter. Confirmed exploited in the wild. Federal remediation due 2 January.",
-      "cves": [
-        "CVE-2026-149566"
-      ],
-      "scored_at": "2026-12-30T18:52:05.644956283Z"
     },
     {
       "id": "kev:CVE-2026-13403",
@@ -112,22 +64,6 @@
       "scored_at": "2026-12-30T18:52:05.644957835Z"
     },
     {
-      "id": "kev:CVE-2026-160616",
-      "source": "kev",
-      "title": "CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
-      "published": "2026-12-30T00:00:00Z",
-      "novelty": 3,
-      "actionability": 5,
-      "score": 8,
-      "quadrant": "STANDING ORDERS",
-      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
-      "cves": [
-        "CVE-2026-160616"
-      ],
-      "scored_at": "2026-12-30T18:52:05.64496116Z"
-    },
-    {
       "id": "kev:CVE-2026-94182",
       "source": "kev",
       "title": "CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability",
@@ -144,6 +80,54 @@
       "scored_at": "2026-12-30T18:52:05.644960179Z"
     },
     {
+      "id": "kev:CVE-2026-107105",
+      "source": "kev",
+      "title": "CVE-2026-107105 — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
+      "cves": [
+        "CVE-2026-107105"
+      ],
+      "scored_at": "2026-12-30T18:52:05.64495429Z"
+    },
+    {
+      "id": "kev:CVE-2026-149566",
+      "source": "kev",
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Broadcom VMware vCenter. Confirmed exploited in the wild. Federal remediation due 2 January.",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "scored_at": "2026-12-30T18:52:05.644956283Z"
+    },
+    {
+      "id": "kev:CVE-2026-107101",
+      "source": "kev",
+      "title": "CVE-2026-107101 — Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "Trellix Trellix HX Console. Confirmed exploited in the wild. Federal remediation due 2 January.",
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "scored_at": "2026-12-30T18:52:05.644959007Z"
+    },
+    {
       "id": "kev:CVE-2026-160619",
       "source": "kev",
       "title": "CVE-2026-160619 — PaperCut MF Deserialization of Untrusted Data Vulnerability",
@@ -158,6 +142,22 @@
         "CVE-2026-160619"
       ],
       "scored_at": "2026-12-30T18:52:05.644963203Z"
+    },
+    {
+      "id": "kev:CVE-2026-160616",
+      "source": "kev",
+      "title": "CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "published": "2026-12-30T00:00:00Z",
+      "novelty": 3,
+      "actionability": 5,
+      "score": 8,
+      "quadrant": "STANDING ORDERS",
+      "dek": "PaperCut PaperCut NG/MF. Confirmed exploited in the wild. Federal remediation due 13 January.",
+      "cves": [
+        "CVE-2026-160616"
+      ],
+      "scored_at": "2026-12-30T18:52:05.64496116Z"
     }
   ],
   "noise": null
